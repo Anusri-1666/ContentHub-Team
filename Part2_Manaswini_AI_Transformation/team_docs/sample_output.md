@@ -1,0 +1,1 @@
+# Sample Demo Output\n\n## Key points\n- Artificial intelligence develops systems for tasks associated with human intelligence.\n- Machine learning learns patterns from data.\n- Generative AI creates new content.\n- Students can use AI to support learning.\n- AI outputs should be checked for accuracy and bias.\n
